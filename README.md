@@ -41,3 +41,12 @@ ES: si Python no encuentra los certificados raíz, defina `SSL_CERT_FILE` con un
 Platform / Plateforme / Plataforma: [SeaTunnel documentation](https://seatunnel.apache.org/docs/transforms/python/).
 
 MIT license. Community project; not an official SeaTunnel integration.
+
+
+## Mise à jour / Update / Actualización
+
+Une nouvelle configuration séquentielle renouvelle le juge et le champ effectivement lu dans la ligne.
+
+Refresh the client and row field when the sequential transform configuration changes.
+
+Renovar el cliente y el campo de fila cuando cambia la configuración secuencial de la transformación.
